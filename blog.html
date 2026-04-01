@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Blog - Vibe Coder | AI Developer and Full Stack Engineer">
+    <meta name="keywords" content="blog, web development, AI, programming, tutorials">
+    <meta name="author" content="Vibe Coder">
+    <title>Blog | Vibe Coder</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-900 text-white font-['Poppins']">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-gray-900/80 backdrop-blur-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-cyan-400">VibeCoder</a>
+
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html#home" class="hover:text-cyan-400 transition-colors">Home</a>
+                <a href="index.html#projects" class="hover:text-cyan-400 transition-colors">Projects</a>
+                <a href="index.html#skills" class="hover:text-cyan-400 transition-colors">Skills</a>
+                <a href="index.html#contact" class="hover:text-cyan-400 transition-colors">Contact</a>
+                <a href="blog.html" class="text-cyan-400 font-medium">Blog</a>
+                <button id="theme-toggle" class="ml-4 text-xl">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+
+            <button id="mobile-menu-button" class="md:hidden text-2xl">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="md:hidden hidden bg-gray-800">
+            <div class="container mx-auto px-6 py-4 flex flex-col space-y-4">
+                <a href="index.html#home" class="hover:text-cyan-400 transition-colors">Home</a>
+                <a href="index.html#projects" class="hover:text-cyan-400 transition-colors">Projects</a>
+                <a href="index.html#skills" class="hover:text-cyan-400 transition-colors">Skills</a>
+                <a href="index.html#contact" class="hover:text-cyan-400 transition-colors">Contact</a>
+                <a href="blog.html" class="text-cyan-400 font-medium">Blog</a>
+                <button id="mobile-theme-toggle" class="text-left">
+                    <i class="fas fa-moon mr-2"></i> Toggle Theme
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Blog Header -->
+    <header class="pt-32 pb-20 bg-gradient-to-r from-cyan-900/30 to-purple-900/30">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">VibeCoder <span class="text-cyan-400">Blog</span></h1>
+            <p class="text-xl text-gray-300 max-w-2xl mx-auto">Insights, tutorials, and thoughts on web development, AI, and modern technology.</p>
+        </div>
+    </header>
+
+    <!-- Blog Content -->
+    <main class="py-16">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Blog Post 4 -->
+                <article class="blog-card bg-gray-900/50 backdrop-blur-lg rounded-xl overflow-hidden border border-gray-700 hover:border-cyan-400 transition-all h-full flex flex-col">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1587620962725-abab7fe55159?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                             alt="JavaScript Performance Optimization"
+                             class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+                    </div>
+                    <div class="p-6 flex-grow">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <span class="text-sm text-cyan-400 bg-cyan-900/30 px-3 py-1 rounded-full">JavaScript</span>
+                            <span class="text-sm text-gray-400"><i class="far fa-clock mr-1"></i> 7 min read</span>
+                        </div>
+                        <h2 class="text-2xl font-bold mb-3">Advanced JavaScript Performance Optimization</h2>
+                        <p class="text-gray-400 mb-4">Techniques to optimize your JavaScript code for maximum performance and efficiency in modern web applications.</p>
+                        <a href="#" class="inline-flex items-center text-cyan-400 hover:text-cyan-300 mt-auto">
+                            Read Article <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                    <div class="px-6 py-3 border-t border-gray-800 text-sm text-gray-400">
+                        <i class="far fa-calendar mr-2"></i> February 28, 2026
+                    </div>
+                </article>
+
+                <!-- Blog Post 5 -->
+                <article class="blog-card bg-gray-900/50 backdrop-blur-lg rounded-xl overflow-hidden border border-gray-700 hover:border-purple-500 transition-all h-full flex flex-col">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                             alt="React Hooks Deep Dive"
+                             class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+                    </div>
+                    <div class="p-6 flex-grow">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <span class="text-sm text-purple-400 bg-purple-900/30 px-3 py-1 rounded-full">React</span>
+                            <span class="text-sm text-gray-400"><i class="far fa-clock mr-1"></i> 9 min read</span>
+                        </div>
+                        <h2 class="text-2xl font-bold mb-3">React Hooks: A Comprehensive Deep Dive</h2>
+                        <p class="text-gray-400 mb-4">Master React Hooks with this in-depth guide covering everything from useState to custom hooks and advanced patterns.</p>
+                        <a href="#" class="inline-flex items-center text-purple-400 hover:text-purple-300 mt-auto">
+                            Read Article <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                    <div class="px-6 py-3 border-t border-gray-800 text-sm text-gray-400">
+                        <i class="far fa-calendar mr-2"></i> February 15, 2026
+                    </div>
+                </article>
+
+                <!-- Blog Post 6 -->
+                <article class="blog-card bg-gray-900/50 backdrop-blur-lg rounded-xl overflow-hidden border border-gray-700 hover:border-pink-500 transition-all h-full flex flex-col">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                             alt="Full Stack Development"
+                             class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+                    </div>
+                    <div class="p-6 flex-grow">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <span class="text-sm text-pink-400 bg-pink-900/30 px-3 py-1 rounded-full">Full Stack</span>
+                            <span class="text-sm text-gray-400"><i class="far fa-clock mr-1"></i> 10 min read</span>
+                        </div>
+                        <h2 class="text-2xl font-bold mb-3">Building a Full Stack Application with Modern Tools</h2>
+                        <p class="text-gray-400 mb-4">Step-by-step guide to building a complete full stack application using the latest technologies and best practices.</p>
+                        <a href="#" class="inline-flex items-center text-pink-400 hover:text-pink-300 mt-auto">
+                            Read Article <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                    <div class="px-6 py-3 border-t border-gray-800 text-sm text-gray-400">
+                        <i class="far fa-calendar mr-2"></i> February 5, 2026
+                    </div>
+                </article>
+
+                <!-- Blog Post 7 -->
+                <article class="blog-card bg-gray-900/50 backdrop-blur-lg rounded-xl overflow-hidden border border-gray-700 hover:border-green-500 transition-all h-full flex flex-col">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                             alt="AI in Web Development"
+                             class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+                    </div>
+                    <div class="p-6 flex-grow">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <span class="text-sm text-green-400 bg-green-900/30 px-3 py-1 rounded-full">AI Development</span>
+                            <span class="text-sm text-gray-400"><i class="far fa-clock mr-1"></i> 8 min read</span>
+                        </div>
+                        <h2 class="text-2xl font-bold mb-3">The Future of AI in Web Development</h2>
+                        <p class="text-gray-400 mb-4">Exploring how artificial intelligence is revolutionizing web development and what it means for developers.</p>
+                        <a href="#" class="inline-flex items-center text-green-400 hover:text-green-300 mt-auto">
+                            Read Article <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                    <div class="px-6 py-3 border-t border-gray-800 text-sm text-gray-400">
+                        <i class="far fa-calendar mr-2"></i> January 22, 2026
+                    </div>
+                </article>
+
+                <!-- Blog Post 8 -->
+                <article class="blog-card bg-gray-900/50 backdrop-blur-lg rounded-xl overflow-hidden border border-gray-700 hover:border-yellow-500 transition-all h-full flex flex-col">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1550439062-609e1531270e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                             alt="Responsive Design"
+                             class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+                    </div>
+                    <div class="p-6 flex-grow">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <span class="text-sm text-yellow-400 bg-yellow-900/30 px-3 py-1 rounded-full">Web Design</span>
+                            <span class="text-sm text-gray-400"><i class="far fa-clock mr-1"></i> 6 min read</span>
+                        </div>
+                        <h2 class="text-2xl font-bold mb-3">Mastering Responsive Web Design in 2026</h2>
+                        <p class="text-gray-400 mb-4">Advanced techniques for creating websites that look and perform beautifully on all devices and screen sizes.</p>
+                        <a href="#" class="inline-flex items-center text-yellow-400 hover:text-yellow-300 mt-auto">
+                            Read Article <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                    <div class="px-6 py-3 border-t border-gray-800 text-sm text-gray-400">
+                        <i class="far fa-calendar mr-2"></i> January 15, 2026
+                    </div>
+                </article>
+
+                <!-- Blog Post 9 -->
+                <article class="blog-card bg-gray-900/50 backdrop-blur-lg rounded-xl overflow-hidden border border-gray-700 hover:border-red-500 transition-all h-full flex flex-col">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                             alt="Web Security"
+                             class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+                    </div>
+                    <div class="p-6 flex-grow">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <span class="text-sm text-red-400 bg-red-900/30 px-3 py-1 rounded-full">Security</span>
+                            <span class="text-sm text-gray-400"><i class="far fa-clock mr-1"></i> 11 min read</span>
+                        </div>
+                        <h2 class="text-2xl font-bold mb-3">Essential Web Security Practices Every Developer Should Know</h2>
+                        <p class="text-gray-400 mb-4">Critical security practices to protect your web applications from common vulnerabilities and attacks.</p>
+                        <a href="#" class="inline-flex items-center text-red-400 hover:text-red-300 mt-auto">
+                            Read Article <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                    <div class="px-6 py-3 border-t border-gray-800 text-sm text-gray-400">
+                        <i class="far fa-calendar mr-2"></i> January 5, 2026
+                    </div>
+                </article>
+                <!-- Blog Post 1 -->
+                <article class="blog-card bg-gray-900/50 backdrop-blur-lg rounded-xl overflow-hidden border border-gray-700 hover:border-cyan-400 transition-all h-full flex flex-col">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                             alt="Building AI-Powered Applications"
+                             class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+                    </div>
+                    <div class="p-6 flex-grow">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <span class="text-sm text-cyan-400 bg-cyan-900/30 px-3 py-1 rounded-full">AI Development</span>
+                            <span class="text-sm text-gray-400"><i class="far fa-clock mr-1"></i> 5 min read</span>
+                        </div>
+                        <h2 class="text-2xl font-bold mb-3">Building AI-Powered Applications with React</h2>
+                        <p class="text-gray-400 mb-4">Learn how to integrate cutting-edge AI models into your React applications to create smarter, more intuitive user experiences.</p>
+                        <a href="#" class="inline-flex items-center text-cyan-400 hover:text-cyan-300 mt-auto">
+                            Read Article <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                    <div class="px-6 py-3 border-t border-gray-800 text-sm text-gray-400">
+                        <i class="far fa-calendar mr-2"></i> April 15, 2026
+                    </div>
+                </article>
+
+                <!-- Blog Post 2 -->
+                <article class="blog-card bg-gray-900/50 backdrop-blur-lg rounded-xl overflow-hidden border border-gray-700 hover:border-purple-500 transition-all h-full flex flex-col">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                             alt="Modern CSS Techniques"
+                             class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+                    </div>
+                    <div class="p-6 flex-grow">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <span class="text-sm text-purple-400 bg-purple-900/30 px-3 py-1 rounded-full">Web Development</span>
+                            <span class="text-sm text-gray-400"><i class="far fa-clock mr-1"></i> 8 min read</span>
+                        </div>
+                        <h2 class="text-2xl font-bold mb-3">Modern CSS Techniques for 2026</h2>
+                        <p class="text-gray-400 mb-4">Explore the latest CSS features and techniques to create stunning, performant websites with less code and better maintainability.</p>
+                        <a href="#" class="inline-flex items-center text-purple-400 hover:text-purple-300 mt-auto">
+                            Read Article <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                    <div class="px-6 py-3 border-t border-gray-800 text-sm text-gray-400">
+                        <i class="far fa-calendar mr-2"></i> March 28, 2026
+                    </div>
+                </article>
+
+                <!-- Blog Post 3 -->
+                <article class="blog-card bg-gray-900/50 backdrop-blur-lg rounded-xl overflow-hidden border border-gray-700 hover:border-pink-500 transition-all h-full flex flex-col">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                             alt="Building a Developer Portfolio"
+                             class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+                    </div>
+                    <div class="p-6 flex-grow">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <span class="text-sm text-pink-400 bg-pink-900/30 px-3 py-1 rounded-full">Career</span>
+                            <span class="text-sm text-gray-400"><i class="far fa-clock mr-1"></i> 6 min read</span>
+                        </div>
+                        <h2 class="text-2xl font-bold mb-3">Building a Standout Developer Portfolio in 2026</h2>
+                        <p class="text-gray-400 mb-4">A comprehensive guide to creating a developer portfolio that effectively showcases your skills and gets you noticed by top tech companies.</p>
+                        <a href="#" class="inline-flex items-center text-pink-400 hover:text-pink-300 mt-auto">
+                            Read Article <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                    <div class="px-6 py-3 border-t border-gray-800 text-sm text-gray-400">
+                        <i class="far fa-calendar mr-2"></i> March 10, 2026
+                    </div>
+                </article>
+            </div>
+
+            <!-- Pagination -->
+            <div class="flex justify-center mt-16">
+                <div class="flex items-center space-x-2">
+                    <a href="#" class="px-4 py-2 bg-cyan-600 text-white rounded-lg hover:bg-cyan-500 transition-colors">1</a>
+                    <a href="#" class="px-4 py-2 bg-gray-800 text-gray-300 rounded-lg hover:bg-gray-700 transition-colors">2</a>
+                    <a href="#" class="px-4 py-2 bg-gray-800 text-gray-300 rounded-lg hover:bg-gray-700 transition-colors">3</a>
+                    <a href="#" class="px-4 py-2 bg-gray-800 text-gray-300 rounded-lg hover:bg-gray-700 transition-colors"><i class="fas fa-chevron-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-12">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <h3 class="text-2xl font-bold text-cyan-400">VibeCoder</h3>
+                    <p class="text-gray-400 mt-2">Crafting digital experiences with code and creativity</p>
+                </div>
+
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-cyan-400 text-2xl transition-colors">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-blue-400 text-2xl transition-colors">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-blue-600 text-2xl transition-colors">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-500">
+                <p>&copy; 2026 VibeCoder. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
